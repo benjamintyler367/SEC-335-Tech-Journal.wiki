@@ -31,7 +31,7 @@ Opaque Boxes
 * Testers have no knowledge of target systems and networks. 
 * Simulate what a real attack looks like. 
 
-Phases of a Pen-Test 
+**Phases of a Pen-Test**
 1. Reconnaissance
 * Identify potential targets (DO NOT ACCESS THE TARGET ENVIRONMENT YET!!!)
 
