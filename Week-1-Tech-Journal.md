@@ -5,4 +5,22 @@ Get to class at 10:00 AM on Tuesdays unless previously discussed. More than 2 we
 ### What is Ethical Hacking
 Penetration testing is "defined as a legal and authorized attempt to locate and successfully exploit computer systems for the purpose of making those systems more secure."
 
+Types of Security Assessments:
+
+Vulnerability Scanning/Assessments 
+* Identifies potential vulnerabilities and then fix them. 
+
+Penetration Testing 
+* Identifies and explois vulnerabiltiues. 
+* Identify and fix proven vulnerabiltes.
+* Not trying to evade detection. 
+
+Red Teaming
+* Attempts to evade detection. 
+
+Adversary Emulation
+* Attempts to emulate a specific adversary/threat. 
+
+
+
 
