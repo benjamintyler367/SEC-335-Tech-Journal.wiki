@@ -40,4 +40,4 @@ The Nmap flag -sn pings addresses but does not port scan and then it reports bac
 
 ## Bash one liner nmap script to ping a range of addresses
 
-`nmap -sn 10.0.5.2-50 > /home/champuser/sweep3.txt`  
+`nmap -sn 10.0.5.2-50 -oG - | awk '/Up$/{print $2}' > /home/champuser/sweep3.txt`  
