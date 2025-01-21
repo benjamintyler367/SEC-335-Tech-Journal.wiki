@@ -29,3 +29,15 @@ This is my script:
 `done`
 
 Asks you for the network address that you will be using and when you enter it it will be assigned to the variable network. Asks you for the ip address that you will be using and when you enter it it will be assigned to the variable start_ip. Asks you for the ip address that you will be ending with and when you enter it it will be assigned to the variable end_ip. The next part is a for loop that will so the start ip to the end ip in a sequence. If the ping comes back alive it is suppressed by /dev/null and then it echos that it is working, if the ping isn't replied to it echos that there was no reply. 
+
+## Deliverable 3
+
+I took the script and just changed the line that has ping on it to fping. 
+
+## Deliverable 4 
+
+The Nmap flag -sn pings addresses but does not port scan and then it reports back if that computer is running or not. 
+
+## Bash one liner nmap script to ping a range of addresses
+
+`nmap -sn 10.0.5.2-50 > /home/champuser/sweep3.txt`  
