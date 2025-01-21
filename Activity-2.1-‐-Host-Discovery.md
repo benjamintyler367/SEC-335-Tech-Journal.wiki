@@ -18,11 +18,11 @@ This is my script:
 
   `if ping -c 1 $network.$ip > /dev/null 2>&1; then`
 
-    `echo "$network.$ip is alive" `
+    ` echo "$network.$ip is alive" `
 
   `else`
 
-    `echo "$network.$ip is not responding" `
+    ` echo "$network.$ip is not responding" `
 
   `fi`
 
