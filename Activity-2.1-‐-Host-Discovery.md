@@ -9,10 +9,15 @@ This is my script:
 `#!/bin/bash`
 
 asks you for the network address that you will be using and when you enter it it will be assigned to the variable network
+
 `read -p "Enter the network address (e.g., 192.168.1): " network`
+
 asks you for the ip address that you will be using and when you enter it it will be assigned to the variable start_ip
+
 `read -p "Enter the starting IP address: " start_ip`
+
 asks you for the ip address that you will be ending with and when you enter it it will be assigned to the variable end_ip
+
 `read -p "Enter the ending IP address: " end_ip`
 
 `for ip in $(seq $start_ip $end_ip); do`
