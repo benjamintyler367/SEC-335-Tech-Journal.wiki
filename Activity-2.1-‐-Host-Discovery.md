@@ -8,24 +8,24 @@ This is my script:
 
 `#!/bin/bash`
 
-asks you for the network address that you will be using and when you enter it it will be assigned to the variable network
-
 `read -p "Enter the network address (e.g., 192.168.1): " network`
 
-asks you for the ip address that you will be using and when you enter it it will be assigned to the variable start_ip
-
 `read -p "Enter the starting IP address: " start_ip`
-
-asks you for the ip address that you will be ending with and when you enter it it will be assigned to the variable end_ip
 
 `read -p "Enter the ending IP address: " end_ip`
 
 `for ip in $(seq $start_ip $end_ip); do`
-  `# Ping each IP address and check the exit status`
+
   `if ping -c 1 $network.$ip > /dev/null 2>&1; then`
+
     `echo "$network.$ip is alive"`
+
   `else`
+
     `echo "$network.$ip is not responding"`
+
   `fi`
+
 `done`
 
+Asks you for the network address that you will be using and when you enter it it will be assigned to the variable network. Asks you for the ip address that you will be using and when you enter it it will be assigned to the variable start_ip. Asks you for the ip address that you will be ending with and when you enter it it will be assigned to the variable end_ip. The next part is a for loop that will so the start ip to the end ip in a sequence. If the ping comes back alive it is suppressed by /dev/null and then it echos that it is working, if the ping isn't replied to it echos that there was no reply. 
