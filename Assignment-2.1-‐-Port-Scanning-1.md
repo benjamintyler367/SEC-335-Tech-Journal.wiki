@@ -45,4 +45,11 @@ This lab provides practical experience with network scanning tools and technique
 
 ## Deliverable 1
 
+1. On Wireshark enter `tcp.port==80` to filter for only port 80. 
+2. In your terminal enter `bash -c "echo >/dev/tcp/10.0.5.21/80"` when you do this a bunch of TCP packets should pop up in your terminal. 
+
+
+## Deliverable 2
+
+
 
