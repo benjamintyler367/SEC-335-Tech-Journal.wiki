@@ -40,3 +40,9 @@ Key Objectives
 
 ## Conclusion
 This lab provides practical experience with network scanning tools and techniques, enhancing understanding of TCP/IP communication and port scanning methodologies.
+
+# Lab steps
+
+## Deliverable 1
+
+
