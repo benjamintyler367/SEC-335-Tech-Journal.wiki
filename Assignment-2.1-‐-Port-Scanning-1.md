@@ -1,5 +1,5 @@
-Ethical Hacking Lab: TCP Connection Analysis and Port Scanning
-Overview
+# Ethical Hacking Lab: TCP Connection Analysis and Port Scanning
+## Overview
 This lab focuses on understanding TCP connections and port scanning techniques using bash scripts, Wireshark, and NMAP. Students gain hands-on experience with essential network scanning tools and methodologies.
 Key Objectives
 
@@ -7,7 +7,7 @@ Key Objectives
     Develop a bash script for scanning multiple hosts and ports
     Explore NMAP functionality and behavior
 
-Lab Components
+## Lab Components
 1. Bash Scripting for Port Scanning
 
     Create a script to perform port scanning on multiple targets
@@ -38,5 +38,5 @@ Lab Components
         Differences between root and non-root NMAP scans
         ICMP echo and timestamp requests in host discovery
 
-Conclusion
+## Conclusion
 This lab provides practical experience with network scanning tools and techniques, enhancing understanding of TCP/IP communication and port scanning methodologies.
