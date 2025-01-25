@@ -3,9 +3,9 @@
 This lab focuses on understanding TCP connections and port scanning techniques using bash scripts, Wireshark, and NMAP. Students gain hands-on experience with essential network scanning tools and methodologies.
 Key Objectives
 
-    Analyze TCP handshake, data transfer, and connection teardown using Wireshark
-    Develop a bash script for scanning multiple hosts and ports
-    Explore NMAP functionality and behavior
+1. Analyze TCP handshake, data transfer, and connection teardown using Wireshark
+2. Develop a bash script for scanning multiple hosts and ports
+3. Explore NMAP functionality and behavior
 
 ## Lab Components
 1. Bash Scripting for Port Scanning
