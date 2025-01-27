@@ -50,6 +50,24 @@ This lab provides practical experience with network scanning tools and technique
 
 
 ## Deliverable 2
+This is the script to ping addresses and ports in files. 
+
+`#!/bin/bash`
+
+`hostfile=`
+`portfile=`
+
+`echo "host,port"`
+`for host in $(cat $hostfile); do `
+        `for port in $(cat $portfile); do`
+                `if timeout .5 bash -c "echo >/dev/tcp/$host/$port" 2>/dev/null;`
+`then`
+                        `echo "$host,$port - OPEN"`
+                `else`
+                        `echo "$host,$port - CLOSED"`
+                `fi`
+        `done`
+`done`
 
 
 
