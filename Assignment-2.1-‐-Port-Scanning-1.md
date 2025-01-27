@@ -58,16 +58,28 @@ This is the script to ping addresses and ports in files.
 `portfile=`
 
 `echo "host,port"`
+
+
 `for host in $(cat $hostfile); do `
+
         `for port in $(cat $portfile); do`
+
                 `if timeout .5 bash -c "echo >/dev/tcp/$host/$port" 2>/dev/null;`
+
 `then`
+
                         `echo "$host,$port - OPEN"`
+
                 `else`
+
                         `echo "$host,$port - CLOSED"`
+
                 `fi`
+
         `done`
+
 `done`
+
 
 
 
