@@ -80,6 +80,14 @@ This is the script to ping addresses and ports in files.
 
 `done`
 
+## Further notes on nmap
+
+`sudo nmap _ipaddr_` This will scan for open ports on an ip address.
+
+`sudo nmap _ipaddr_ -p _port number_` This will nmap and see if a specific port on a network is open. 
+
+`sudo nmap -pn _ipaddr_ -p _port number_` This will allow you nmap a network when it is blocking pings. By using -Pn, Nmap will attempt port scans on the target host(s) regardless of whether they respond to ping or not. 
+
 
 
 
