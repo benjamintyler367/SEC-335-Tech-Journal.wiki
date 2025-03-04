@@ -5,6 +5,7 @@ markdown table
 |   gandalf.grey  |   gandalfrockyou      |   ssh login   |
 |   galadriel     |   galadrielarwen111   |   ssh login   |
 |   boromir       |   BoRomir2000Z        |   ssh login   |
+|   peregrin.took |   28Peregrin          |   ssh login   |
 |   bilbo         |   Rivendell107        |   HTTP        |
 |   frodo         |   1Brandywine         |   HTTP        |
 |   samwise       |   RosieRosie          |   HTTP        |
